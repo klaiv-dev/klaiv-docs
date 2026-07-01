@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Diamond: top(24,4) left(4,24) bottom(24,44) right(44,24) center(24,24) — equal diagonals 40x40 -->
+  <path d="M24 4  L4  24 L24 24 Z" fill="#5DCAA5"/>
+  <path d="M4  24 L24 44 L24 24 Z" fill="#1D9E75"/>
+  <path d="M24 4  L44 24 L24 24 Z" fill="#9FE1CB"/>
+  <path d="M44 24 L24 44 L24 24 Z" fill="#5DCAA5"/>
+</svg>
