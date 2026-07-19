@@ -8,7 +8,7 @@ Klaiv is a SysML and UML architecture modeling tool that stores your models as p
 
 Available today as a VS Code extension.
 
-**[Install for VS Code →](<MARKETPLACE_URL>)**  ·  [See a real model](<AUTOWARE_EXAMPLE_URL>)
+**[Install for VS Code →](https://marketplace.visualstudio.com/items?itemName=Klaiv.klaiv-vscode)**  ·  [See a real model](https://github.com/klaiv-dev/autoware)
 
 <p align="center">
   <img src="assets/Klaiv_Shot.png" alt="Klaiv in VS Code: the Autoware system decomposition diagram on the left, the YAML it is stored as on the right" width="900">
@@ -64,7 +64,7 @@ On top of that, Klaiv adds what a closed-format tool cannot:
 - **Validation in the editor.** Klaiv checks the model against a set of rules as you edit and flags problems with suggested fixes in place.
 - **Visual merge.** When two branches change the same diagram and git cannot merge it, Klaiv shows both versions and lets you resolve the conflict on the canvas.
 - **Your own types.** You can extend the metamodel with custom element, relationship, and diagram types in a profile file that travels with the repo, so the tool fits your domain without leaving the format.
-- **Diagram diffs on pull requests.** When a PR changes diagrams, the Klaiv GitHub action posts a single comment linking the before and after of each one, so reviewers see what changed on the canvas, not just in the YAML. The rendered images live on a separate branch, so they never clutter your real history and the comment stays compact even when several diagrams change. Today it covers structural diagrams and use case diagrams and is still being sharpened. The other behavioral diagrams are not in the diff yet. Setup is a workflow you add to your .github/workflows folder, and the guide for that is still being written.
+- **Diagram diffs on pull requests.** When a PR changes diagrams, the Klaiv GitHub action posts a single comment linking the before and after of each one, so reviewers see what changed on the canvas, not just in the YAML. The rendered images live on a separate branch, so they never clutter your real history and the comment stays compact even when several diagrams change. It covers every diagram type. Setup is a workflow you add to your .github/workflows folder, and the [diagram-diff action repo](https://github.com/klaiv-dev/diagram-diff-action) has the full setup.
 
 <p align="center">
   <img src="assets/pr-diagram-diff.png" alt="A diagram diff on a pull request, showing the system decomposition before and after the change" width="850">
@@ -77,6 +77,12 @@ On the way, at different stages from planned to built but not yet released.
 
 - **A validation gate for CI.** The same checks Klaiv runs in the editor, available from the command line so a pull request can fail when the architecture is invalid or a reference does not resolve.
 - **Bidirectional traceability.** The model and the code live in the same repository, so you can link an architecture element straight to the code that implements it and walk the trace either way, with no second tool to cross. Klaiv flags a link when it goes stale, so the trace does not drift out of date between audits.
+
+## See it on a real project
+
+[Autoware](https://github.com/klaiv-dev/autoware), the open-source autonomous-driving stack, modeled in Klaiv. This is a real, medium-sized system, not a toy example: over two dozen diagrams spanning UML, SysML, and a custom profile, exercising every diagram type Klaiv supports, with names, topics, and message types taken from the actual Autoware source.
+
+Each diagram was built in its own pull request, so you can [browse them through their diagram-diff previews](https://github.com/klaiv-dev/autoware/pulls?q=is%3Apr) and see Klaiv's output without installing anything.
 
 ## Where Klaiv is now
 
@@ -112,7 +118,7 @@ Tenets are the rules I use to choose between options when I design a feature for
 
 ## Get started
 
-1. Install Klaiv from the [VS Code Marketplace](<MARKETPLACE_URL>), or search "Klaiv" in the Extensions panel.
+1. Install Klaiv from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Klaiv.klaiv-vscode), or search "Klaiv" in the Extensions panel.
 2. Open a folder and run **Klaiv: Initialize New Model** from the command palette (Ctrl+Shift+P).
 3. Add an element, open a diagram, and you are modeling. The [getting started guide](docs/getting-started.md) walks through it step by step.
 
@@ -120,8 +126,8 @@ Want a worked example first? [Build your first model](tutorials/01-your-first-mo
 
 ## Documentation
 
-- [Status and roadmap](docs/status.md)
-- [Getting started](docs/getting-started.md)
+- [Status and roadmap (work in progress)](docs/status.md)
+- [Getting started (work in progress)](docs/getting-started.md)
 - [Examples](docs/examples.md)
 
 ## Tutorials
